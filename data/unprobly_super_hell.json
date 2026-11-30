@@ -8,5 +8,6 @@
   "percentToQualify": 100,
   "password": "Free Copy",
   "points": 10.66,
-  "records": [ { "user": "DerpyDaDuck", "percent": 100 } ]
+  "records": [ { "user": "DerpyDaDuck", "percent": 100 } 
+  ]
 }
