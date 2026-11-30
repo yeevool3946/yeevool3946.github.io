@@ -13,7 +13,7 @@ export default {
                 verified: [
                     { rank: 13, level: "Five", score: 23.09, link: "https://youtube.com" },
                     { rank: 5, level: "Pain engine underrat", score: 38.65, link: "https://youtube.com" },
-                    { rank: 12, level: "Happy corridor", score: 24.63, link: "https://youtube.com" }
+                    { rank: 12, level: "Happy corridor", score: 24.63, link: "https://youtube.com" },
                     { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
                 ],
                 completed: [
