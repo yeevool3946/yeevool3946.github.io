@@ -8,5 +8,5 @@
   "percentToQualify": 100,
   "password": "Free Copy",
   "points": 10.66,
-  "records": []
+  "records": [ { "user": "DerpyDaDuck", "percent": 100 }, ]
 }
