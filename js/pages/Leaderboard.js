@@ -41,9 +41,10 @@ export default {
             },
             {
                 user: "tFluffy",
-                total: 365.84,
+                total: 387.49,
                 verified: [
-                    { rank: 3, level: "Jungle probably", score: 43.96, link: "https://youtube.com" }
+                    { rank: 3, level: "Jungle probably", score: 43.96, link: "https://youtube.com" },
+                     { rank: 14, level: "Disorderment", score: 21.65, link: "https://youtube.com" }
                 ],
                 completed: [
                     { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" },
@@ -60,7 +61,8 @@ export default {
                     { rank: 23, level: "Unwaved 130", score: 12.13, link: "https://youtube.com" },
                     { rank: 24, level: "Go cloud", score: 11.37, link: "https://youtube.com" },
                     { rank: 25, level: "5 click redo", score: 10.66, link: "https://youtube.com" },
-                    { rank: 26, level: "Tsrif", score: 10.00, link: "https://youtube.com" }
+                    { rank: 26, level: "Tsrif", score: 10.00, link: "https://youtube.com" },
+                    { rank: 14, level: "Disorderment", score: 21.65, link: "https://youtube.com" }
                 ],
                 progressed: []
             },
