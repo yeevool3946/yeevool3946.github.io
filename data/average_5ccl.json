@@ -1,1 +1,14 @@
-
+{
+  "id": 153240546,
+  "name": "Average 5ccl",
+  "author": "goofdude",
+  "creators": ["goofdude"],
+  "verifier": "goofdude",
+  "verification": "https://www.youtube.com/watch?v=JEqeB8hZsuY",
+  "percentToQualify": 100,
+  "password": "Free Copy",
+  "points": 33.98,
+  "records": [
+   { "user": "Homeless123_", "percent": 100 }
+  ]
+}
