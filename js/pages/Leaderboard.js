@@ -9,12 +9,13 @@ export default {
         leaderboard: [
             {
                 user: "th3name",
-                total: 490.93,
+                total: 529.58,
                 verified: [
                     { rank: 13, level: "Five", score: 23.09, link: "https://youtube.com" },
                     { rank: 5, level: "Pain engine underrat", score: 38.65, link: "https://youtube.com" },
                     { rank: 12, level: "Happy corridor", score: 24.63, link: "https://youtube.com" },
-                    { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" }
+                    { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
+                    { rank: 5, level: "Diamond God", score: 38.65, link: "https://youtube.com" }
                 ],
                 completed: [
                     { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
@@ -68,12 +69,13 @@ export default {
                 progressed: []
             },
             {
-                user: "Goofdude",
-                total: 327.89,
+                user: "Homeless123",
+                total: 340.23,
                 verified: [
                     { rank: 7, level: "Color", score: 33.98, link: "https://youtube.com" },
                     { rank: 15, level: "Hooray", score: 20.30, link: "https://youtube.com" },
-                    { rank: 21, level: "Pain engine overrated", score: 13.80, link: "https://youtube.com" }
+                    { rank: 21, level: "Pain engine overrated", score: 13.80, link: "https://youtube.com" },
+                    { rank: 22, level: "86 assassination", score: 12.94, link: "https://youtube.com" }
                 ],
                 completed: [
                     { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" },
@@ -116,10 +118,12 @@ export default {
             },
             {
                 user: "BlissBee",
-                total: 201.33,
+                total: 231.20,
                 verified: [
                     { rank: 8, level: "Pickle Rick Accuracy", score: 31.86, link: "https://youtube.com" },
-                    { rank: 11, level: "Dikle Sick Assary", score: 26.27, link: "https://youtube.com" }
+                    { rank: 11, level: "Dikle Sick Assary", score: 26.27, link: "https://youtube.com" },
+                    { rank: 9, level: "please stop talking", score: 29.87, link: "https://youtube.com" },
+                     { rank: 9, level: "Uousstbzxvfm", score: 29.87, link: "https://youtube.com" }
                 ],
                 completed: [
                     { rank: 9, level: "Uousstbzxvfm", score: 29.87, link: "https://youtube.com" },
