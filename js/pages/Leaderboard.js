@@ -9,7 +9,7 @@ export default {
         leaderboard: [
             {
                 user: "th3name",
-                total: 529.58,
+                total: 568.23,
                 verified: [
                     { rank: 13, level: "Five", score: 23.09, link: "https://youtube.com" },
                     { rank: 5, level: "Pain engine underrat", score: 38.65, link: "https://youtube.com" },
@@ -20,6 +20,7 @@ export default {
                 completed: [
                     { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
                     { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" },
+                    { rank: 5, level: "5CCLarp", score: 41.22, link: "https://youtu.be/ZEyXQaQGk4M" },
                     { rank: 6, level: "Pain engine", score: 36.24, link: "https://youtube.com" },
                     { rank: 7, level: "Color", score: 33.98, link: "https://youtube.com" },
                     { rank: 8, level: "Pickle Rick Accuracy", score: 31.86, link: "https://youtube.com" },
