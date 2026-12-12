@@ -9,7 +9,7 @@ export default {
         leaderboard: [
             {
                 user: "th3name",
-                total: 568.23,
+                total: 602.13,
                 verified: [
                     { rank: 13, level: "Five", score: 23.09, link: "https://youtube.com" },
                     { rank: 5, level: "Pain engine underrat", score: 38.65, link: "https://youtube.com" },
