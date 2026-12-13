@@ -9,6 +9,7 @@
   "password": "Free Copy",
   "points": 43.96,
   "records": [
-    { "user": "th3name", "percent": 100 }
+    { "user": "th3name", "percent": 100 },
+    { "user": "pixelfactorial", "percent": 100 }
   ]
 }
