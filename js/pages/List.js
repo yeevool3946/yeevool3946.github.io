@@ -59,6 +59,7 @@ export default {
                     <p v-if="selected + 1 <= 75"><strong>{{ level.percentToQualify }}%</strong> or better to qualify</p>
                     <p v-else-if="selected + 1 <= 150"><strong>100%</strong> or better to qualify</p>
                     <p v-else>This level does not accept new records.</p>
+                    <p>{{ requiresRawFootage(level.name) ? 'This level requires Raw Footage.' : 'This level does not require Raw Footage.' }}</p>
                     <table class="records">
                         <tr v-for="record in level.records" class="record">
                             <td class="percent">
@@ -127,6 +128,23 @@ export default {
         loading: true,
         selected: 0,
         errors: [],
+        rawFootageLevels: [
+            "5 clicks championz",
+            "Me when 5ccl",
+            "jungle probably",
+            "The muncher",
+            "5CCLarp",
+            "Diamond God",
+            "Pain engine underrat",
+            "Pain engine",
+            "Color",
+            "Please Stop Talking",
+            "Pickle Rick Accuracy",
+            "UltimateOmegaUnnerfedSilentSakupenTartarusBloodbathInfinityZetaXtremeV99FinalMix",
+            "August 12 2036",
+            "Dikle Sick Assary",
+            "unprobly super hell",
+        ],
         roleIconMap,
         store
     }),
@@ -170,5 +188,8 @@ export default {
     methods: {
         embed,
         score,
+        requiresRawFootage(name) {
+            return this.rawFootageLevels.includes(name);
+        },
     },
 };
