@@ -8,6 +8,8 @@
   "percentToQualify": 100,
   "password": "Free Copy",
   "points": 10.66,
-  "records": [ { "user": "Homeless123_", "percent": 100 }
+  "records": [ 
+    { "user": "Homeless123_", "percent": 100 },
+    { "user": "86Bottles", "percent": 100 }
   ]
 }
