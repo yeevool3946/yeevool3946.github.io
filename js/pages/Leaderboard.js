@@ -171,6 +171,28 @@ export default {
                 progressed: []
             },
             {
+                user: "86bottles",
+                total: 121.21,
+                verified: [
+                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
+                ],
+                completed: [
+                    { rank: 26, level: "FPH", score: 15.69, link: "https://youtube.com" },
+                    { rank: 24, level: "Go cloud", score: 11.37, link: "https://youtube.com" },
+                    { rank: 25, level: "5 click redo", score: 10.66, link: "https://youtube.com" },
+                     { rank: 32, level: "5 click machine", score: 6.79, link: "https://youtube.com" },
+                    { rank: 24, level: "Unwaved 130", score: 6.37, link: "https://youtube.com" },
+                    { rank: 24, level: "86 assassination", score: 11.37, link: "https://youtube.com" },
+                    { rank: 17, level: "Disorderment", score: 17.85, link: "https://youtube.com" },
+                    { rank: 27, level: "YeeVool's birthday present", score: 9.38, link: "https://youtube.com" },
+                     { rank: 28, level: "Average 5ccl", score: 8.79, link: "https://youtube.com" },
+                     { rank: 22, level: "5 ig", score: 12.94, link: "https://youtube.com" }
+                
+                
+                ],
+                progressed: []
+            },
+            {
                 user: "Anticroom",
                 total: 109.00,
                 verified: [],
@@ -221,28 +243,6 @@ export default {
                 completed: [
                     { rank: 14, level: "Frost bite", score: 21.65, link: "https://youtube.com" },
                     { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
-                ],
-                progressed: []
-            },
-            {
-                user: "86bottles",
-                total: 121.21,
-                verified: [
-                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
-                ],
-                completed: [
-                    { rank: 26, level: "FPH", score: 15.69, link: "https://youtube.com" },
-                    { rank: 24, level: "Go cloud", score: 11.37, link: "https://youtube.com" },
-                    { rank: 25, level: "5 click redo", score: 10.66, link: "https://youtube.com" },
-                     { rank: 32, level: "5 click machine", score: 6.79, link: "https://youtube.com" },
-                    { rank: 24, level: "Unwaved 130", score: 6.37, link: "https://youtube.com" },
-                    { rank: 24, level: "86 assassination", score: 11.37, link: "https://youtube.com" },
-                    { rank: 17, level: "Disorderment", score: 17.85, link: "https://youtube.com" },
-                    { rank: 27, level: "YeeVool's birthday present", score: 9.38, link: "https://youtube.com" },
-                     { rank: 28, level: "Average 5ccl", score: 8.79, link: "https://youtube.com" },
-                     { rank: 22, level: "5 ig", score: 12.94, link: "https://youtube.com" }
-                
-                
                 ],
                 progressed: []
             },
