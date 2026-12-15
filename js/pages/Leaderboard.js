@@ -226,7 +226,7 @@ export default {
             },
             {
                 user: "86bottles",
-                total: 47.72,
+                total: 121.21,
                 verified: [
                     { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
                 ],
