@@ -286,6 +286,17 @@ export default {
                 progressed: []
             }
         ],
+         user: "DerpyDaDuck",
+                total: 38.43,
+                verified: [ 
+                    { rank: 21, level: "Hyrials intestines", score: 13.8, link: "https://youtube.com" },
+                    { rank: 35, level: "5 click machine", score: 5.59, link: "https://youtube.com" },
+                    { rank: 16, level: "unprobly super hell", score: 19.04, link: "https://youtube.com" }
+                          ],
+                completed: [],
+                progressed: []
+            }
+        ],
         loading: false,
         selected: 0,
         err: [],
