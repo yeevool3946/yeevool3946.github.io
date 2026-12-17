@@ -158,23 +158,12 @@ export default {
                 ],
                 progressed: []
             },
-            {
-                user: "ZenosSins",
-                total: 127.08,
-                verified: [
-                    { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" }
-                ],
-                completed: [
-                    { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
-                    { rank: 9, level: "Color", score: 29.87, link: "https://youtube.com" }
-                ],
-                progressed: []
-            },
-            {
+             {
                 user: "86bottles",
-                total: 121.21,
+                total: 130,
                 verified: [
-                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
+                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" },
+                     { rank: 28, level: "homeless didi 4 this", score: 8.79, link: "https://youtube.com" },
                 ],
                 completed: [
                     { rank: 26, level: "FPH", score: 15.69, link: "https://youtube.com" },
@@ -189,6 +178,18 @@ export default {
                      { rank: 22, level: "5 ig", score: 12.94, link: "https://youtube.com" }
                 
                 
+                ],
+                progressed: []
+            },
+            {
+                user: "ZenosSins",
+                total: 127.08,
+                verified: [
+                    { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" }
+                ],
+                completed: [
+                    { rank: 2, level: "Me when 5ccl", score: 46.88, link: "https://youtube.com" },
+                    { rank: 9, level: "Color", score: 29.87, link: "https://youtube.com" }
                 ],
                 progressed: []
             },
