@@ -256,8 +256,8 @@ export default {
                 ],
                 progressed: []
             },
-                   ],
-         user: "DerpyDaDuck",
+            {
+                user: "DerpyDaDuck",
                 total: 38.43,
                 verified: [ 
                     { rank: 21, level: "Hyrials intestines", score: 13.8, link: "https://youtube.com" },
@@ -296,6 +296,7 @@ export default {
                 ],
                 progressed: []
             }
+        ],
         loading: false,
         selected: 0,
         err: [],
