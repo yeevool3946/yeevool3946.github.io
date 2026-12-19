@@ -1,4 +1,5 @@
 import { localize } from '../util.js';
+import { fetchLeaderboard } from '../content.js';
 import Spinner from '../components/Spinner.js';
 
 export default {
@@ -276,7 +277,7 @@ export default {
                 progressed: []
             }
         ],
-        loading: false,
+        loading: true,
         selected: 0,
         err: [],
     }),
@@ -363,6 +364,18 @@ export default {
         entry() {
             return this.leaderboard[this.selected];
         },
+    },
+    async mounted() {
+        try {
+            const [leaderboard, errors] = await fetchLeaderboard();
+            this.leaderboard = leaderboard;
+            this.err = errors;
+        } catch (error) {
+            console.error("Failed to load leaderboard.", error);
+            this.err = ["Failed to load live leaderboard; showing cached scores."];
+        } finally {
+            this.loading = false;
+        }
     },
     methods: {
         localize,
