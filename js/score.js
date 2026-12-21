@@ -8,9 +8,10 @@ const scale = 2;
  * @param {Number} rank Position on the list
  * @param {Number} percent Percentage of completion
  * @param {Number} minPercent Minimum percentage required
+ * @param {Number} maxRank Number of levels on the list
  * @returns {Number}
  */
-export function score(rank, percent, minPercent) {
+export function score(rank, percent, minPercent, maxRank) {
     if (rank > 150) {
         return 0;
     }
@@ -18,18 +19,9 @@ export function score(rank, percent, minPercent) {
         return 0;
     }
 
-    const customPoints = [
-        50.00, 46.88, 43.96, 41.22, 38.65,
-        36.24, 33.98, 31.86, 29.87, 28.01,
-        26.27, 24.63, 23.09, 21.65, 20.30,
-        19.04, 17.85, 16.74, 15.69, 14.71,
-        13.80, 12.94, 12.13, 11.37, 10.66,
-        10.00
-    ];
-
-    let baseScore = rank <= customPoints.length
-        ? customPoints[rank - 1]
-        : Math.max(1, round(10 * Math.pow(0.9375, rank - 26)));
+    const baseScore = maxRank <= 1
+        ? 50
+        : Math.min(50, Math.max(10, 50 - ((rank - 1) / (maxRank - 1)) * 40));
 
     let score = baseScore *
         ((percent - (minPercent - 1)) / (100 - (minPercent - 1)));
@@ -40,7 +32,7 @@ export function score(rank, percent, minPercent) {
         return round(score - score / 3);
     }
 
-    return Math.max(round(score), 0);
+    return Math.min(50, Math.max(10, round(score)));
 }
 
 export function round(num) {

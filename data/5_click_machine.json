@@ -8,6 +8,7 @@
   "percentToQualify": 100,
   "Needs raw": "No",
   "points": 10.66,
-  "records": [ { "user": "DerpyDaDuck", "percent": 100 }
+  "records": [ { "user": "DerpyDaDuck", "percent": 100 },
+      { "user": "86Bottles", "percent": 100 }
   ]
 }

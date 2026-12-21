@@ -1,5 +1,5 @@
 {
-  "id": 152889811,
+  "id": 153342601,
   "name": "86 assassination",
   "author": "Homeless123_",
   "creators": ["Homeless123_"],
@@ -8,6 +8,6 @@
   "percentToQualify": 100,
   "password": "Free Copy",
   "points": 10.66,
-  "records": [ { "user": "Homeless123_", "percent": 100 }
+  "records": [ { "user": "Homeless123_", "percent": 100 }, { "user": "86Bottles", "percent": 100 }
   ]
 }

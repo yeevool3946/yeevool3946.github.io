@@ -1,4 +1,5 @@
 import { localize } from '../util.js';
+import { fetchLeaderboard } from '../content.js';
 import Spinner from '../components/Spinner.js';
 
 export default {
@@ -158,8 +159,31 @@ export default {
                 ],
                 progressed: []
             },
+             {
+                user: "86bottles",
+                total: 130,
+                verified: [
+                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" },
+                     { rank: 28, level: "homeless didi 4 this", score: 8.79, link: "https://youtube.com" },
+                ],
+                completed: [
+                    { rank: 26, level: "FPH", score: 15.69, link: "https://youtube.com" },
+                    { rank: 24, level: "Go cloud", score: 11.37, link: "https://youtube.com" },
+                    { rank: 25, level: "5 click redo", score: 10.66, link: "https://youtube.com" },
+                     { rank: 32, level: "5 click machine", score: 6.79, link: "https://youtube.com" },
+                    { rank: 24, level: "Unwaved 130", score: 6.37, link: "https://youtube.com" },
+                    { rank: 24, level: "86 assassination", score: 11.37, link: "https://youtube.com" },
+                    { rank: 17, level: "Disorderment", score: 17.85, link: "https://youtube.com" },
+                    { rank: 27, level: "YeeVool's birthday present", score: 9.38, link: "https://youtube.com" },
+                     { rank: 28, level: "Average 5ccl", score: 8.79, link: "https://youtube.com" },
+                     { rank: 22, level: "5 ig", score: 12.94, link: "https://youtube.com" }
+                
+                
+                ],
+                progressed: []
+            },
             {
-                user: "ZenosSins",
+                user: "Zenos_sins",
                 total: 127.08,
                 verified: [
                     { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" }
@@ -225,19 +249,6 @@ export default {
                 progressed: []
             },
             {
-                user: "86bottles",
-                total: 47.72,
-                verified: [
-                    { rank: 36, level: "Tsrif", score: 5.24, link: "https://youtube.com" }
-                ],
-                completed: [
-                    { rank: 26, level: "FPH", score: 15.69, link: "https://youtube.com" },
-                    { rank: 24, level: "Go cloud", score: 11.37, link: "https://youtube.com" },
-                    { rank: 25, level: "5 click redo", score: 10.66, link: "https://youtube.com" }
-                ],
-                progressed: []
-            },
-            {
                 user: "pixelfactorial",
                 total: 43.96,
                verified: [],
@@ -246,6 +257,17 @@ export default {
                 ],
                 progressed: []
             },
+            {
+                user: "DerpyDaDuck",
+                total: 38.43,
+                verified: [ 
+                    { rank: 21, level: "Hyrials intestines", score: 13.8, link: "https://youtube.com" },
+                    { rank: 35, level: "5 click machine", score: 5.59, link: "https://youtube.com" },
+                    { rank: 16, level: "unprobly super hell", score: 19.04, link: "https://youtube.com" }
+                          ],
+                completed: [],
+                progressed: []
+           },
             {
                 user: "Moen22",
                 total: 37.80,
@@ -276,7 +298,7 @@ export default {
                 progressed: []
             }
         ],
-        loading: false,
+        loading: true,
         selected: 0,
         err: [],
     }),
@@ -363,6 +385,18 @@ export default {
         entry() {
             return this.leaderboard[this.selected];
         },
+    },
+    async mounted() {
+        try {
+            const [leaderboard, errors] = await fetchLeaderboard();
+            this.leaderboard = leaderboard;
+            this.err = errors;
+        } catch (error) {
+            console.error("Failed to load leaderboard.", error);
+            this.err = ["Failed to load live leaderboard; showing cached scores."];
+        } finally {
+            this.loading = false;
+        }
     },
     methods: {
         localize,
