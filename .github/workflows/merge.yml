@@ -5,16 +5,20 @@ on:
   - cron: "0 0,3,6,9,12,15,18,21 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   merge:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Merge main into production
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git fetch --unshallow
           git pull origin main
           git checkout production
           git pull origin production
