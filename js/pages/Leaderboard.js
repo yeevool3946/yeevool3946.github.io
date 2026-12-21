@@ -183,7 +183,7 @@ export default {
                 progressed: []
             },
             {
-                user: "ZenosSins",
+                user: "Zenos_sins",
                 total: 127.08,
                 verified: [
                     { rank: 4, level: "The muncher", score: 41.22, link: "https://youtube.com" }
